@@ -1,0 +1,7 @@
+labeler,dataset,true θ*,naive θ (hard),bias (hard),accuracy,macro-F1
+Qwen2.5-3B,RUHSOLD (offensive),0.464,0.916,0.452,0.534,0.455
+Qwen2.5-3B,Sentiment (negative),0.268,0.605,0.337,0.595,0.588
+Qwen2.5-3B (order-debiased),RUHSOLD (offensive),0.464,0.861,0.397,0.571,0.52
+Qwen2.5-3B (order-debiased),Sentiment (negative),0.268,0.665,0.397,0.542,0.54
+Qwen2.5-7B (order-debiased),RUHSOLD (offensive),0.464,0.556,0.092,0.765,0.765
+Qwen2.5-7B (order-debiased),Sentiment (negative),0.268,0.25,-0.018,0.779,0.711

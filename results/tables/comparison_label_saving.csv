@@ -1,0 +1,7 @@
+labeler,dataset,25,50,100,200,400,800
+Qwen2.5-3B,RUHSOLD (offensive),-2.0,8.0,6.0,7.0,9.0,12.0
+Qwen2.5-3B,Sentiment (negative),1.0,7.0,13.0,14.0,13.0,14.0
+Qwen2.5-3B (order-debiased),RUHSOLD (offensive),3.0,17.0,13.0,14.0,14.0,16.0
+Qwen2.5-3B (order-debiased),Sentiment (negative),1.0,-16.0,15.0,15.0,13.0,14.0
+Qwen2.5-7B (order-debiased),RUHSOLD (offensive),27.0,35.0,36.0,35.0,35.0,37.0
+Qwen2.5-7B (order-debiased),Sentiment (negative),11.0,17.0,22.0,24.0,23.0,23.0
